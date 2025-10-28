@@ -1,5 +1,7 @@
 # SourceScrub
 
+**[🚀 Live Demo](https://sourcescrub.vercel.app)**
+
 A professional, language-aware code comment removal tool built with Next.js. SourceScrub intelligently strips comments from source code archives while preserving critical metadata like shebangs, license headers, and file permissions.
 
 ## Features
