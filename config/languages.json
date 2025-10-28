@@ -1,0 +1,250 @@
+{
+  "languages": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "extensions": [".js", ".mjs", ".cjs"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^/\\*!", "@license", "@preserve"],
+      "astParser": "babel"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "extensions": [".ts", ".tsx", ".mts", ".cts"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^/\\*!", "@license", "@preserve"],
+      "astParser": "typescript"
+    },
+    {
+      "id": "jsx",
+      "name": "JSX",
+      "extensions": [".jsx"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "@license"],
+      "astParser": "babel"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "extensions": [".py", ".pyw"],
+      "singleLineComment": "#",
+      "multiLineComment": { "start": "\"\"\"", "end": "\"\"\"" },
+      "preservePatterns": ["^#!/", "^# -\\*- coding:", "^# coding:", "^# type:"],
+      "astParser": "python"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "extensions": [".java"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^/\\*!", "@license", "@preserve"],
+      "astParser": "java"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "extensions": [".c", ".h"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^/\\*!", "@license"],
+      "astParser": "c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "extensions": [".cpp", ".hpp", ".cc", ".hh", ".cxx", ".hxx"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^/\\*!", "@license"],
+      "astParser": "cpp"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "extensions": [".go"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^//go:build", "^// \\+build"],
+      "astParser": "go"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "extensions": [".rs"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^//!", "^///", "@license"],
+      "astParser": "rust"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "extensions": [".rb", ".gemspec"],
+      "singleLineComment": "#",
+      "multiLineComment": { "start": "=begin", "end": "=end" },
+      "preservePatterns": ["^#!/", "^# -\\*- coding:", "^# coding:"],
+      "astParser": "ruby"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "extensions": [".php", ".phtml"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^#!/", "^<\\?php", "@license"],
+      "astParser": "php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "extensions": [".pl", ".pm"],
+      "singleLineComment": "#",
+      "preservePatterns": ["^#!/"],
+      "astParser": "perl"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "extensions": [".kt", ".kts"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "astParser": "kotlin"
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "extensions": [".scala"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "astParser": "scala"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "extensions": [".swift"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "astParser": "swift"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "extensions": [".dart"],
+      "singleLineComment": "//",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "astParser": "dart"
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "extensions": [".r", ".R"],
+      "singleLineComment": "#",
+      "preservePatterns": [],
+      "astParser": "r"
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "extensions": [".hs", ".lhs"],
+      "singleLineComment": "--",
+      "multiLineComment": { "start": "{-", "end": "-}" },
+      "astParser": "haskell"
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "extensions": [".ex", ".exs"],
+      "singleLineComment": "#",
+      "astParser": "elixir"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "extensions": [".clj", ".cljs", ".cljc"],
+      "singleLineComment": ";",
+      "astParser": "clojure"
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "extensions": [".groovy", ".gradle"],
+      "singleLineComment": "//",
+      "astParser": "groovy"
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "extensions": [".ps1", ".psm1"],
+      "singleLineComment": "#",
+      "astParser": "powershell"
+    },
+    {
+      "id": "docker",
+      "name": "Dockerfile",
+      "extensions": [],
+      "filenames": ["Dockerfile"],
+      "singleLineComment": "#",
+      "preservePatterns": ["^# escape=", "^# syntax="],
+      "astParser": "docker"
+    },
+    {
+      "id": "makefile",
+      "name": "Makefile",
+      "extensions": [],
+      "filenames": ["Makefile", "makefile"],
+      "singleLineComment": "#",
+      "astParser": "make"
+    },
+    {
+      "id": "json",
+      "name": "JSON",
+      "extensions": [".json"],
+      "preservePatterns": [],
+      "astParser": "json"
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "extensions": [".md", ".markdown"],
+      "preservePatterns": [],
+      "astParser": "markdown"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "extensions": [".css", ".scss", ".sass", ".less"],
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "preservePatterns": ["^/\\*!"],
+      "astParser": "css"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "extensions": [".html", ".htm", ".xhtml"],
+      "multiLineComment": { "start": "<!--", "end": "-->" },
+      "preservePatterns": ["^<!DOCTYPE", "^<!--!"],
+      "astParser": "html"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "extensions": [".sql"],
+      "singleLineComment": "--",
+      "multiLineComment": { "start": "/*", "end": "*/" },
+      "astParser": "sql"
+    },
+    {
+      "id": "yaml",
+      "name": "YAML",
+      "extensions": [".yaml", ".yml"],
+      "singleLineComment": "#",
+      "astParser": "yaml"
+    }
+  ]
+}
+
